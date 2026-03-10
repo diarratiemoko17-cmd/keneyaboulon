@@ -1,0 +1,2264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Dr KONE KENEYA BULON - Expertise en Santé Naturelle au Mali. Découvrez nos remèdes bio 100% naturels pour traiter vos maux. Livraison gratuite partout au Mali.">
+    <meta name="keywords" content="santé naturelle, remèdes bio, plantes médicinales, Mali, Dr KONE, tisanes, poudres, huiles, Bamako">
+    <meta name="author" content="Dr KONE KENEYA BULON">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://drkone.com/">
+    <meta property="og:title" content="Dr KONE KENEYA BULON - Expertise en Santé Naturelle">
+    <meta property="og:description" content="Découvrez nos remèdes bio pour traiter vos maux de façon durable. Livraison gratuite au Mali.">
+    <meta property="og:image" content="logo/logo.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://drkone.com/">
+    <meta property="twitter:title" content="Dr KONE KENEYA BULON - Expertise en Santé Naturelle">
+    <meta property="twitter:description" content="Découvrez nos remèdes bio pour traiter vos maux de façon durable. Livraison gratuite au Mali.">
+    <meta property="twitter:image" content="logo/logo.png">
+    
+    <title>Dr KONE KENEYA BULON - Expertise en Santé Naturelle | Mali</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo/favicon.png">
+    <link rel="apple-touch-icon" href="logo/apple-touch-icon.png">
+    
+    <!-- Fonts & Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- RESET & VARIABLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --primary-green: #2E8B57;
+            --light-green: #dcfce7;
+            --dark-green: #1a4731;
+            --gold: #FFD700;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --white: #ffffff;
+            --bg-light: #f9fafb;
+            --danger: #ef4444;
+            --card-bg: #ffffff;
+            --border-color: #f0f0f0;
+            --orange-money: #FF7900;
+            --moov-money: #0056A4;
+            --wave-money: #00AEEF;
+            --shadow-sm: 0 2px 8px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+            --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+            --transition: all 0.3s ease;
+        }
+
+        /* --- MODE SOMBRE --- */
+        body.dark-mode {
+            --text-dark: #e5e7eb;
+            --text-light: #9ca3af;
+            --white: #111827;
+            --bg-light: #1f2937;
+            --light-green: #064e3b;
+            --card-bg: #1f2937;
+            --border-color: #374151;
+            --shadow-sm: 0 2px 8px rgba(0,0,0,0.2);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.25);
+            --shadow-lg: 0 8px 24px rgba(0,0,0,0.3);
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: var(--white);
+            overflow-x: hidden;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+
+        /* --- TYPOGRAPHY --- */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+        h2 { font-size: clamp(1.5rem, 4vw, 2.5rem); }
+        h3 { font-size: clamp(1.2rem, 3vw, 1.5rem); }
+
+        /* --- NAVIGATION --- */
+        .header {
+            background: var(--white);
+            box-shadow: var(--shadow-sm);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 12px;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .logo-icon:hover {
+            transform: rotate(-3deg) scale(1.05);
+        }
+
+        .logo-text h2 {
+            font-size: 1.5rem;
+            color: var(--dark-green);
+            margin-bottom: 0;
+        }
+
+        .logo-text p {
+            font-size: 0.7rem;
+            color: var(--primary-green);
+            font-weight: 500;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-green);
+            transition: var(--transition);
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-green);
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .theme-toggle {
+            cursor: pointer;
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            padding: 8px;
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .theme-toggle:hover {
+            background: var(--bg-light);
+            transform: rotate(15deg);
+        }
+
+        .cart-icon {
+            background: var(--primary-green);
+            color: white;
+            padding: 8px 18px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+        }
+
+        .cart-icon:hover {
+            background: var(--dark-green);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .mobile-cart {
+            display: none;
+            position: absolute;
+            top: 15px;
+            right: 15px;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: radial-gradient(circle at top right, var(--bg-light), var(--white));
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+            padding-bottom: 40px;
+        }
+
+        .hero-badge {
+            background: var(--light-green);
+            color: var(--primary-green);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .hero-content h1 {
+            color: var(--dark-green);
+            margin-bottom: 20px;
+        }
+
+        .hero-highlight {
+            color: var(--primary-green);
+        }
+
+        .hero-description {
+            margin: 20px 0 30px;
+            color: var(--text-light);
+            max-width: 600px;
+            font-size: 1.1rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        /* --- VIDEO SECTION --- */
+        .video-section {
+            padding: 60px 0;
+            background: var(--white);
+        }
+
+        .video-title {
+            text-align: center;
+            color: var(--dark-green);
+            margin-bottom: 30px;
+        }
+
+        .video-container {
+            max-width: 800px;
+            margin: 0 auto;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            background: #000;
+            position: relative;
+            aspect-ratio: 16/9;
+        }
+
+        .video-container video {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* --- FEATURES SECTION --- */
+        .features {
+            padding: 60px 0;
+            background: var(--bg-light);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 30px 20px;
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .feature-card i {
+            font-size: 2.5rem;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* --- PRODUCTS SECTION --- */
+        .products-section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--dark-green);
+            margin-bottom: 30px;
+        }
+
+        .search-box {
+            max-width: 400px;
+            margin: 0 auto 30px;
+            position: relative;
+        }
+
+        .search-box i {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-light);
+            z-index: 1;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 12px 20px 12px 45px;
+            border-radius: 50px;
+            border: 1px solid var(--border-color);
+            background: var(--card-bg);
+            color: var(--text-dark);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 3px rgba(46, 139, 86, 0.1);
+        }
+
+        .filters-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .filter-btn {
+            padding: 8px 20px;
+            border-radius: 50px;
+            border: 1px solid var(--border-color);
+            background: var(--card-bg);
+            color: var(--text-dark);
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-green);
+            color: white;
+            border-color: var(--primary-green);
+        }
+
+        .sort-select {
+            padding: 8px 15px;
+            border-radius: 50px;
+            border: 1px solid var(--border-color);
+            background: var(--card-bg);
+            color: var(--text-dark);
+            cursor: pointer;
+            font-weight: 500;
+            margin-left: 10px;
+        }
+
+        .sort-select:focus {
+            outline: none;
+            border-color: var(--primary-green);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 10px 0;
+        }
+
+        .product-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 15px;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            position: relative;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary-green);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 260px;
+            object-fit: contain;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            background: #f3f4f6;
+            transition: var(--transition);
+            padding: 10px;
+        }
+
+        .product-card:hover .product-img {
+            transform: scale(1.02);
+        }
+
+        .product-name {
+            color: var(--text-dark);
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .product-desc {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin-bottom: 10px;
+            flex-grow: 1;
+        }
+
+        .product-price {
+            color: var(--primary-green);
+            font-weight: 800;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .add-to-cart-btn {
+            background: var(--primary-green);
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition);
+            margin-top: auto;
+        }
+
+        .add-to-cart-btn:hover {
+            background: var(--dark-green);
+        }
+
+        /* --- REVIEWS SECTION --- */
+        .reviews-section {
+            padding: 60px 0;
+            background: var(--bg-light);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .review-card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .review-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .stars {
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .stars i {
+            margin-right: 2px;
+        }
+
+        .review-text {
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .review-author {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        /* --- FAQ SECTION --- */
+        .faq-section {
+            padding: 60px 0;
+        }
+
+        /* --- FOOTER --- */
+        .footer {
+            background: var(--dark-green);
+            color: white;
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo h3 {
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .footer-logo p {
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        .footer-links h4,
+        .footer-contact h4 {
+            color: white;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .footer-contact p {
+            margin-bottom: 10px;
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        .footer-contact i {
+            margin-right: 10px;
+            width: 20px;
+        }
+
+        .payment-logos {
+            text-align: center;
+            padding: 20px 0;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .payment-logos p {
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .payment-logo {
+            height: 35px;
+            margin: 0 10px;
+            filter: brightness(0) invert(1);
+            opacity: 0.9;
+            transition: var(--transition);
+        }
+
+        .payment-logo:hover {
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        .copyright {
+            text-align: center;
+            font-size: 0.8rem;
+            opacity: 0.6;
+            margin-top: 20px;
+        }
+
+        /* --- MODALS --- */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(5px);
+            overflow-y: auto;
+        }
+
+        .modal-content {
+            background: var(--card-bg);
+            color: var(--text-dark);
+            margin: 30px auto;
+            width: 90%;
+            max-width: 500px;
+            border-radius: 20px;
+            padding: 30px;
+            position: relative;
+            animation: slideIn 0.3s ease;
+            box-shadow: var(--shadow-lg);
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateY(-30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .close-modal {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--text-light);
+            transition: var(--transition);
+            line-height: 1;
+        }
+
+        .close-modal:hover {
+            color: var(--danger);
+            transform: rotate(90deg);
+        }
+
+        .modal-title {
+            color: var(--dark-green);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        /* --- CONTACT MODAL --- */
+        .contact-info-box {
+            padding: 20px;
+            background: var(--light-green);
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        .contact-row {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .contact-icon {
+            width: 45px;
+            height: 45px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-green);
+            font-size: 1.2rem;
+        }
+
+        .contact-details p {
+            font-weight: 600;
+            margin-bottom: 3px;
+        }
+
+        .contact-details small {
+            opacity: 0.7;
+            font-size: 0.8rem;
+        }
+
+        /* --- CART MODAL --- */
+        .cart-items {
+            max-height: 300px;
+            overflow-y: auto;
+            margin-bottom: 20px;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .cart-item:last-child {
+            border-bottom: none;
+        }
+
+        .cart-item-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .cart-item-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .cart-item-details h4 {
+            font-size: 0.95rem;
+            margin-bottom: 3px;
+        }
+
+        .cart-item-price {
+            color: var(--primary-green);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .cart-item-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .qty-btn {
+            width: 28px;
+            height: 28px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-light);
+            color: var(--text-dark);
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .qty-btn:hover {
+            background: var(--primary-green);
+            color: white;
+            border-color: var(--primary-green);
+        }
+
+        .item-qty {
+            font-weight: 600;
+            min-width: 20px;
+            text-align: center;
+        }
+
+        .cart-total {
+            text-align: right;
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--primary-green);
+            margin: 20px 0;
+            padding-top: 15px;
+            border-top: 2px dashed var(--border-color);
+        }
+
+        /* --- PAYMENT METHODS --- */
+        .payment-methods {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .pay-option {
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            padding: 12px 5px;
+            cursor: pointer;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .pay-option:hover {
+            transform: translateY(-2px);
+        }
+
+        .pay-option.active[data-type="orange"] {
+            border-color: var(--orange-money);
+            background: rgba(255, 121, 0, 0.05);
+        }
+
+        .pay-option.active[data-type="moov"] {
+            border-color: var(--moov-money);
+            background: rgba(0, 86, 164, 0.05);
+        }
+
+        .pay-option.active[data-type="wave"] {
+            border-color: var(--wave-money);
+            background: rgba(0, 174, 239, 0.05);
+        }
+
+        .pay-option img {
+            height: 25px;
+            object-fit: contain;
+            margin-bottom: 5px;
+        }
+
+        .pay-option small {
+            display: block;
+            font-size: 0.7rem;
+            font-weight: 600;
+        }
+
+        .payment-instruction {
+            display: none;
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            animation: fadeIn 0.3s;
+        }
+
+        .payment-instruction.visible {
+            display: block;
+        }
+
+        .instruction-orange {
+            background: #fff5eb;
+            color: #d35400;
+            border-left: 4px solid var(--orange-money);
+        }
+
+        .instruction-moov {
+            background: #eef4ff;
+            color: #0056A4;
+            border-left: 4px solid var(--moov-money);
+        }
+
+        .instruction-wave {
+            background: #e0f7ff;
+            color: #00AEEF;
+            border-left: 4px solid var(--wave-money);
+        }
+
+        .compose-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 16px;
+            background: var(--primary-green);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .compose-btn:hover {
+            background: var(--dark-green);
+        }
+
+        /* --- FORMS --- */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid var(--border-color);
+            background: var(--white);
+            color: var(--text-dark);
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 3px rgba(46, 139, 86, 0.1);
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+        }
+
+        .btn-primary {
+            background: var(--primary-green);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--dark-green);
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: white;
+        }
+
+        .btn-whatsapp:hover {
+            background: #128C7E;
+        }
+
+        /* --- SHARE BAR --- */
+        .share-bar {
+            position: fixed;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            z-index: 99;
+        }
+
+        .share-btn {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .share-btn:hover {
+            transform: translateX(5px);
+        }
+
+        .share-facebook {
+            background: #1877f2;
+            border-radius: 0 8px 0 0;
+        }
+
+        .share-whatsapp {
+            background: #25D366;
+            border-radius: 0 0 8px 0;
+        }
+
+        /* --- BACK TO TOP --- */
+        #back-to-top {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 99;
+            border: none;
+            outline: none;
+            background-color: var(--primary-green);
+            color: white;
+            cursor: pointer;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+        }
+
+        #back-to-top:hover {
+            background-color: var(--dark-green);
+            transform: translateY(-3px);
+        }
+
+        /* --- UTILITY CLASSES --- */
+        .text-center { text-align: center; }
+        .text-primary { color: var(--primary-green); }
+        .text-light { color: var(--text-light); }
+        .mb-1 { margin-bottom: 0.5rem; }
+        .mb-2 { margin-bottom: 1rem; }
+        .mb-3 { margin-bottom: 1.5rem; }
+        .mb-4 { margin-bottom: 2rem; }
+        .mt-1 { margin-top: 0.5rem; }
+        .mt-2 { margin-top: 1rem; }
+        .mt-3 { margin-top: 1.5rem; }
+        .mt-4 { margin-top: 2rem; }
+        .p-1 { padding: 0.5rem; }
+        .p-2 { padding: 1rem; }
+        .p-3 { padding: 1.5rem; }
+        .p-4 { padding: 2rem; }
+
+        /* --- ANIMATIONS --- */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .cart-animate {
+            animation: bounce 0.5s ease;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 992px) {
+            .nav-menu {
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            
+            .mobile-cart {
+                display: block;
+            }
+            
+            .header {
+                padding: 5px 0;
+            }
+            
+            .nav-container {
+                padding: 8px 15px;
+            }
+            
+            .logo-icon {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .logo-text h2 {
+                font-size: 1.2rem;
+            }
+            
+            .logo-text p {
+                font-size: 0.6rem;
+            }
+            
+            .hero {
+                padding-top: 80px;
+                min-height: auto;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+            }
+            
+            .hero-buttons .btn {
+                width: 100%;
+            }
+            
+            .share-bar {
+                top: auto;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                flex-direction: row;
+                transform: none;
+            }
+            
+            .share-btn {
+                width: 50%;
+                border-radius: 0;
+            }
+            
+            .share-facebook {
+                border-radius: 0;
+            }
+            
+            .share-whatsapp {
+                border-radius: 0;
+            }
+            
+            .filters-container {
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                padding-bottom: 15px;
+                justify-content: flex-start;
+                -webkit-overflow-scrolling: touch;
+            }
+            
+            .filter-btn {
+                white-space: nowrap;
+            }
+            
+            .sort-select {
+                min-width: 140px;
+            }
+            
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+                gap: 15px;
+            }
+            
+            .modal-content {
+                margin: 15px auto;
+                padding: 20px;
+                width: 95%;
+            }
+            
+            .payment-methods {
+                gap: 5px;
+            }
+            
+            .pay-option {
+                padding: 8px 3px;
+            }
+            
+            .pay-option img {
+                height: 20px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+                text-align: center;
+            }
+            
+            .footer-contact i {
+                display: block;
+                margin: 0 auto 5px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .product-img {
+                height: 220px;
+            }
+            
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .payment-logo {
+                height: 25px;
+                margin: 0 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- BACK TO TOP BUTTON -->
+    <button id="back-to-top" onclick="scrollToTop()" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- SHARE BAR -->
+    <div class="share-bar">
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https://drkone.com" target="_blank" rel="noopener noreferrer" class="share-btn share-facebook" aria-label="Partager sur Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://wa.me/?text=Découvrez%20les%20remèdes%20naturels%20du%20Dr%20KONE%20%3A%20https%3A%2F%2Fdrkone.com" target="_blank" rel="noopener noreferrer" class="share-btn share-whatsapp" aria-label="Partager sur WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo" onclick="closeMobileMenu()">
+                <img src="logo/logo.png" alt="Logo Dr KONE KENEYA BULON" class="logo-icon" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2280%22%20height%3D%2280%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%232E8B57%22%2F%3E%3Ctext%20x%3D%2240%22%20y%3D%2245%22%20font-size%3D%2218%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%22%3EDr%20KONE%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                <div class="logo-text">
+                    <h2>Dr KONE</h2>
+                    <p>Keneya Bulon BALADALA FURA 🌿</p>
+                </div>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#presentation">Présentation</a></li>
+                <li><a href="#products">Boutique</a></li>
+                <li><a href="#reviews">Avis</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="javascript:void(0)" onclick="openModal('contact-modal')">Contact</a></li>
+                <li>
+                    <i class="fas fa-moon theme-toggle" onclick="toggleTheme()" title="Mode sombre/clair"></i>
+                </li>
+                <li>
+                    <a href="javascript:void(0)" class="cart-icon" onclick="openModal('cart-modal')">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span id="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <div class="mobile-cart">
+            <a href="javascript:void(0)" class="cart-icon" onclick="openModal('cart-modal')">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cart-count-mobile">0</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">🌿 SANTÉ 100% NATURELLE</span>
+                <h1>
+                    Retrouvez la force <br>
+                    <span class="hero-highlight">des plantes bio.</span>
+                </h1>
+                <p class="hero-description">
+                    Le Dr KONE combine savoir ancestral et expertise moderne pour traiter vos maux de façon durable, avec des remèdes 100% naturels.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary" style="width: auto;">Voir les remèdes</a>
+                    <a href="javascript:void(0)" onclick="openModal('contact-modal')" class="btn" style="width: auto; background: transparent; color: var(--primary-green); border: 2px solid var(--primary-green);">Nous contacter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO SECTION -->
+    <section id="presentation" class="video-section">
+        <div class="container">
+            <h2 class="video-title">Découvrez notre savoir-faire en vidéo</h2>
+            <div class="video-container">
+                <video controls poster="images/video-poster.jpg">
+                    <source src="PUB.mp4" type="video/mp4">
+                    <source src="PUB.webm" type="video/webm">
+                    Votre navigateur ne supporte pas la lecture de vidéos. 
+                    <a href="PUB.mp4">Téléchargez la vidéo</a>
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>100% Bio</h3>
+                    <p>Plantes sélectionnées sans produits chimiques, respectueuses de votre santé.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-truck-medical"></i>
+                    <h3>Livraison Gratuite</h3>
+                    <p>Partout au Mali en 24h/48h. Service rapide et fiable.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-user-doctor"></i>
+                    <h3>Suivi Personnalisé</h3>
+                    <p>Conseils du Dr KONE inclus pour un traitement optimal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">🌿 Nos Remèdes Naturels</h2>
+            
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Rechercher un produit..." onkeyup="filterProducts()">
+            </div>
+            
+            <div class="filters-container">
+                <button type="button" class="filter-btn active" onclick="setCategory('all', this)">Tous</button>
+                <button type="button" class="filter-btn" onclick="setCategory('Tisane', this)">Tisanes</button>
+                <button type="button" class="filter-btn" onclick="setCategory('Huile', this)">Huiles</button>
+                <button type="button" class="filter-btn" onclick="setCategory('Poudre', this)">Poudres</button>
+                <button type="button" class="filter-btn" onclick="setCategory('Sirop', this)">Sirop</button>
+                
+                <select id="sort-price" class="sort-select" onchange="filterProducts()">
+                    <option value="default">Trier par prix</option>
+                    <option value="asc">Prix: Croissant</option>
+                    <option value="desc">Prix: Décroissant</option>
+                </select>
+            </div>
+            
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS SECTION -->
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <h2 class="section-title">⭐ Avis de nos patients</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"La tisane pour l'estomac a changé ma vie. Plus de douleurs après les repas. Merci Dr KONE !"</p>
+                    <p class="review-author">- Fatoumata D., Bamako</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="review-text">"Livraison très rapide à Sikasso. Produits efficaces contre les infections urinaires."</p>
+                    <p class="review-author">- Moussa K., Sikasso</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Excellent suivi, le Dr prend le temps d'expliquer comment utiliser les remèdes. Je recommande !"</p>
+                    <p class="review-author">- Aminata T., Koulikoro</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <h2 class="section-title">❓ Questions Fréquentes</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <h3>Comment commander ?</h3>
+                    <p>Ajoutez les produits au panier, choisissez votre mode de paiement, et confirmez via WhatsApp. Nous vous contacterons pour confirmer la livraison.</p>
+                </div>
+                
+                <div class="review-card">
+                    <h3>La livraison est-elle gratuite ?</h3>
+                    <p>Oui, la livraison est gratuite partout au Mali pour toute commande, sans minimum d'achat.</p>
+                </div>
+                
+                <div class="review-card">
+                    <h3>Vos produits sont-ils certifiés ?</h3>
+                    <p>Nos remèdes sont issus de la pharmacopée traditionnelle malienne et préparés selon des méthodes ancestrales, sans additifs chimiques.</p>
+                </div>
+                
+                <div class="review-card">
+                    <h3>Y a-t-il des contre-indications ?</h3>
+                    <p>Consultez un professionnel de santé avant utilisation, surtout si vous êtes enceinte, allaitante, ou sous traitement médical.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT MODAL -->
+    <div id="contact-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('contact-modal')">&times;</span>
+            <h2 class="modal-title">📞 Contactez-nous</h2>
+            
+            <div class="contact-info-box">
+                <div class="contact-row">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="contact-details">
+                        <p>WhatsApp</p>
+                        <small>+223 76 89 90 63</small>
+                    </div>
+                </div>
+                <div class="contact-row">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <p>Appels</p>
+                        <small>+223 76 89 90 63</small>
+                    </div>
+                </div>
+            </div>
+            
+            <form onsubmit="sendContactMessage(event)">
+                <div class="form-group">
+                    <input type="text" class="form-control" id="contact-name" placeholder="Votre nom complet" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" class="form-control" id="contact-phone" placeholder="Votre téléphone" required>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" id="contact-message" rows="4" placeholder="Votre message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Envoyer via WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- PRODUCT DETAIL MODAL -->
+    <div id="product-detail-modal" class="modal">
+        <div class="modal-content" style="max-width: 600px;">
+            <span class="close-modal" onclick="closeModal('product-detail-modal')">&times;</span>
+            <div id="product-detail-content"></div>
+        </div>
+    </div>
+
+    <!-- CART MODAL -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('cart-modal')">&times;</span>
+            <h2 class="modal-title">
+                <i class="fas fa-shopping-basket"></i> Mon Panier
+            </h2>
+            
+            <div id="cart-items-container" class="cart-items"></div>
+            
+            <div id="cart-footer" style="display: none;">
+                <div class="cart-total">
+                    Total: <span id="cart-total-amount">0</span> F CFA
+                </div>
+                
+                <div>
+                    <p style="font-weight: 600; margin-bottom: 10px;">Mode de paiement :</p>
+                    <div class="payment-methods">
+                        <div class="pay-option" onclick="selectPayment('orange', this)" data-type="orange">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Orange_logo.svg/1200px-Orange_logo.svg.png" alt="Orange Money" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2230%22%20height%3D%2230%22%20viewBox%3D%220%200%2030%2030%22%3E%3Crect%20width%3D%2230%22%20height%3D%2230%22%20fill%3D%22%23FF7900%22%2F%3E%3Ctext%20x%3D%2215%22%20y%3D%2218%22%20font-size%3D%2210%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EOM%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                            <small>Orange Money</small>
+                        </div>
+                        <div class="pay-option" onclick="selectPayment('moov', this)" data-type="moov">
+                            <img src="images/moov-africa.png" alt="Moov Africa Mali" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2230%22%20height%3D%2230%22%20viewBox%3D%220%200%2030%2030%22%3E%3Crect%20width%3D%2230%22%20height%3D%2230%22%20fill%3D%22%230056A4%22%2F%3E%3Ctext%20x%3D%2215%22%20y%3D%2218%22%20font-size%3D%2210%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EMOOV%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                            <small>My Moov Mali</small>
+                        </div>
+                        <div class="pay-option" onclick="selectPayment('wave', this)" data-type="wave">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Wave_Money_Logo.png" alt="Wave Mali" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2230%22%20height%3D%2230%22%20viewBox%3D%220%200%2030%2030%22%3E%3Crect%20width%3D%2230%22%20height%3D%2230%22%20fill%3D%22%2300AEEF%22%2F%3E%3Ctext%20x%3D%2215%22%20y%3D%2218%22%20font-size%3D%2210%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EWAVE%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                            <small>Wave Mali</small>
+                        </div>
+                    </div>
+                    
+                    <div id="instruction-orange" class="payment-instruction instruction-orange">
+                        <strong>📱 Orange Money :</strong><br>
+                        Composez <strong>#144#1*1#</strong> suivi du montant total.<br>
+                        <a href="tel:#144#1*1#" class="compose-btn">Composer #144#1*1#</a>
+                    </div>
+                    
+                    <div id="instruction-moov" class="payment-instruction instruction-moov">
+                        <strong>📱 Moov Money Mali  :</strong><br>
+                        Composez <strong>*166*2#1#</strong> pour effectuer votre paiement.<br>
+                        <a href="tel:*166*2#1#" class="compose-btn">Composer *166*2#1#</a>
+                    </div>
+                    
+                    <div id="instruction-wave" class="payment-instruction instruction-wave">
+                        <strong>📱 Wave Mali :</strong><br>
+                        Ouvrez l'application Wave ou composez <strong>*111#</strong>.<br>
+                        <a href="tel:*111#" class="compose-btn">Composer *111#</a>
+                    </div>
+                </div>
+                
+                <form onsubmit="checkoutWhatsApp(event)" class="mt-3">
+                    <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 10px;">
+                        <i class="fas fa-info-circle"></i> Informations de livraison :
+                    </p>
+                    
+                    <div class="form-group">
+                        <input type="text" id="cust-name" class="form-control" placeholder="Nom complet" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" id="cust-city" class="form-control" placeholder="Ville et quartier" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Confirmer la commande
+                    </button>
+                </form>
+            </div>
+            
+            <div id="cart-empty-msg" class="text-center p-4" style="color: var(--text-light);">
+                <i class="fas fa-shopping-basket fa-3x mb-2" style="opacity: 0.3;"></i>
+                <p>Votre panier est vide.</p>
+                <button class="btn btn-primary mt-2" onclick="closeModal('cart-modal');">Continuer mes achats</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Dr KONE KENEYA BULON</h3>
+                    <p>Expertise en Santé Naturelle depuis 2010</p>
+                    <p style="margin-top: 15px; font-size: 0.9rem;">
+                        <i class="fas fa-map-marker-alt"></i> Sikasso, Mali<br>
+                        <i class="fas fa-phone"></i> +223 76 89 90 63<br>
+                        <i class="fas fa-envelope"></i> contact@drkone.com
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Liens utiles</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#products">Boutique</a></li>
+                        <li><a href="#reviews">Avis clients</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="javascript:void(0)" onclick="openModal('contact-modal')">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Horaires</h4>
+                    <p>Lun - Ven : 8h - 18h<br>
+                    Samedi : 9h - 15h<br>
+                    Dimanche : Fermé</p>
+                    
+                    <h4 style="margin-top: 20px;">Suivez-nous</h4>
+                    <p>
+                        <a href="#" style="color: white; margin-right: 10px;"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" style="color: white; margin-right: 10px;"><i class="fab fa-whatsapp fa-lg"></i></a>
+                        <a href="#" style="color: white;"><i class="fab fa-instagram fa-lg"></i></a>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="payment-logos">
+                <p>Paiements acceptés :</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Orange_logo.svg/1200px-Orange_logo.svg.png" alt="Orange Money" class="payment-logo" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2240%22%20height%3D%2230%22%20viewBox%3D%220%200%2040%2030%22%3E%3Crect%20width%3D%2240%22%20height%3D%2230%22%20fill%3D%22%23FF7900%22%2F%3E%3Ctext%20x%3D%2220%22%20y%3D%2218%22%20font-size%3D%2212%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EOM%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                <img src="images/moov-africa.png" alt="Moov Africa Mali" class="payment-logo" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2240%22%20height%3D%2230%22%20viewBox%3D%220%200%2040%2030%22%3E%3Crect%20width%3D%2240%22%20height%3D%2230%22%20fill%3D%22%230056A4%22%2F%3E%3Ctext%20x%3D%2220%22%20y%3D%2218%22%20font-size%3D%2210%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EMOOV%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Wave_Money_Logo.png" alt="Wave Mali" class="payment-logo" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2240%22%20height%3D%2230%22%20viewBox%3D%220%200%2040%2030%22%3E%3Crect%20width%3D%2240%22%20height%3D%2230%22%20fill%3D%22%2300AEEF%22%2F%3E%3Ctext%20x%3D%2220%22%20y%3D%2218%22%20font-size%3D%2210%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EWAVE%3C%2Ftext%3E%3C%2Fsvg%3E'">
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2024 Dr KONE KENEYA BULON - Tous droits réservés.</p>
+                <p style="font-size: 0.7rem; margin-top: 5px;">Site réalisé par <a href="#" style="color: white; text-decoration: underline;">Digital Mali</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Configuration
+        const WHATSAPP_NUMBER = "22376899063";
+        const SITE_URL = "https://drkone.com";
+        const SITE_NAME = "Dr KONE KENEYA BULON";
+        
+        // Variables globales
+        let cart = [];
+        let currentCategory = 'all';
+        let selectedPaymentMethod = "Non spécifié";
+
+        // Produits (remplacés par ceux de index.html)
+        const products = [
+           { 
+  id: 1, 
+  category: "Poudre", 
+  name: "TROMPES BOUCHEES", 
+  desc: "Désencombrer et Nettoyer.", 
+  fullDesc: "Cette tisane ancestrale est formulée pour une efficacité optimale, notamment pour le soin <b>Trompe Bouchée</b>, Que ce soit sous forme de boisson ou de poudre, nos produits agissent en profondeur, <b>Nettoyer les voies de reproduction</b> de manière douce, <b>Réduire les inflammations internes</b> grâce aux vertus des plantes, Favoriser un environnement sain pour une fertilité retrouvée. <b>La Boisson</b> Prendre un demi-verre (environ 10cl) matin et soir, de préférence à jeun le matin et juste avant le coucher. <b>La Poudre</b> Mélanger une cuillère à café de poudre dans une tasse d'eau tiède ou dans une bouillie légère. À consommer une fois par jour, de préférence le soir. <b>Durée du traitement :</b> Pour une efficacité optimale, nous recommandons une cure de <b>21 jours consécutifs</b>. Ne pas interrompre le traitement pendant le cycle (sauf avis contraire personnalisé). <b>Précautions importantes :</b> Conserver les bouteilles au frais après ouverture. <b>Interdit aux femmes enceintes</b> (le traitement est fait pour aider à concevoir, pas à utiliser pendant la grossesse). Buvez beaucoup d'eau durant la cure pour aider le corps à éliminer les impuretés. Ingrédients 100% naturels sans effets secondaires.", 
+  price: 37000, 
+  image: "images/Trompe Bouchée.jpg" 
+},
+
+            { 
+  id: 2, 
+  category: "Tisane", 
+  name: "HEPATITE (Bien-Dimi)", 
+  desc: "Conçue pour combattre les Infections Hépatites A, B et C.", 
+  fullDesc: "Une formule issue de la pharmacopée traditionnelle pour <b>purifier votre organisme</b>. Aide à régénérer le foie et à renforcer votre système immunitaire. Des plantes sélectionnées pour leur pureté et leur puissance. <b>Prendre une cuillère à soupe du produit.</b> Mélanger dans un bol d'eau tiède. Boire en deux temps : <b>Matin et Soir</b>. Le traitement complet est généralement de <b>1 mois et 15 jours</b>.", 
+  price: 12000, 
+  image: "images/Hépatite (Bien-dimi).jpg" 
+},
+            { 
+  id: 3, 
+  category: "Tisane", 
+  name: "DETOXIFICATION DE L'ORGANISME", 
+  desc: "Nettoyer le sang et Booster l'Energie Vitale.", 
+  fullDesc: "<b>100% Naturel & Authentique:</b> Regardez la richesse de nos racines, aucun additif chimique, juste la puissance de la terre. <b>Action Puissante:</b> Idéal pour traiter les infections persistantes, nettoyer le sang et booster l'énergie vitale. <b>Qualité Premium:</b> Un savoir-faire ancestral mis en bouteille pour garantir une efficacité maximale dès les premières utilisations. <b>Conseils d'utilisation:</b> 1. Remplissez la bouteille d'eau tiède ou de l'astuce de votre choix (selon les conseils fournis). 2.Laissez infuser pour que les racines libèrent toutes leurs propriétés. 3.Consommez selon la posologie indiquée sur l'étiquette pour un nettoyage complet. <b>Les Secrets de RACINE PUR:</b> Votre bouteille contient un mélange synergique de plantes médicinales sélectionnées pour leurs propriétés uniques. Voici comment elles agissent sur votre santé. <b>1. Les Racines Fibreuses (Nettoyage & Détox):</b> Bienfaits: Agissent comme un filtre pour le sang. Elles aident à éliminer les toxines accumulées dans le foie et les reins. Action: Idéal pour purifier l'organisme après une infection ou une période de fatigue intense. <b>2. Les Écorces Brunes (Anti-inflammatoire):</b> Bienfaits: Riches en principes actifs qui combattent les inflammations internes. Action: lles aident à réduire les douleurs corporelles et sont essentielles pour traiter les problèmes de ganglions ou de kystes. <b>3.Les Écorces Jaunes (Antibactérien Naturel):</b> Bienfaits: Connues pour leurs vertus antibiotiques et antifongiques puissantes. Action: Elles s'attaquent directement aux bactéries responsables des infections persistantes et renforcent le système immunitaire. <b>4.Les Graines et Éléments Noirs (Vitalité):</b> Bienfaits: Stimulent la circulation sanguine et boostent l'énergie. Action: Redonnent de la force au corps durant le traitement et aident à réguler les fonctions digestives. 💡 <b>Le Saviez-vous ?</b> L'infusion de racines permet d'extraire les minéraux et les vitamines les plus profonds de la plante, offrant une concentration de bienfaits bien supérieure aux feuilles simples. <b>Conseil de l'expert :</b> Plus vous laissez infuser, plus le goût sera prononcé et les actifs puissants. Vous pouvez généralement recharger la bouteille avec de l'eau 2 à 3 fois avant de changer les racines. ", 
+  price: 17500, 
+  image: "images/RACINE PUR.jpg" 
+},
+            { 
+  id: 4, 
+  category: "Tisane", 
+  name: "CONFORT INTIME", 
+  desc: "Hygiène et la Santé Intime Féminine.", 
+  fullDesc: "<b>Savoir-faire Traditionnel :</b> Une recette authentique, sans produits chimiques agressifs, pour respecter votre corps. <b>Protection Naturelle :</b> Combat efficacement les infections et les pertes blanches inhabituelles. <b>Équilibre Retrouvé :</b> Aide à purifier et à maintenir une hygiène intime saine grâce aux plantes médicinales. <b>Conseils d'Utilisation (Posologie) :</b> 1.Prendre <b>02 cuillères à soupe</b> du produit. 2.Mélanger dans un litre d'eau tiède. 3.Utiliser la solution pour votre <b>toilette intime matin et soir</b>. Continuez le traitement jusqu'à satisfaction totale pour un nettoyage complet. <b>100% Naturel :</b> Contrairement aux produits chimiques, nos mélanges de racines et d'écorces respectent l'équilibre délicat de votre corps sans l'agresser. <b>Sans Effets Secondaires :</b> Utilisés conformément à la posologie indiquée, nos soins ne provoquent pas de réactions indésirables. Ils agissent en douceur pour soigner à la source. <b>Conseils Personnalisés :</b> Nous recommandons simplement de bien respecter les dosages et, par mesure de précaution, <b>de ne pas utiliser le produit si vous êtes enceinte</b>. Votre bien-être est notre priorité. Si vous avez une condition médicale particulière, n'hésitez pas à nous en parler en toute confidentialité avant de commencer. 🙏", 
+  price: 8000, 
+  image: "images/Confort Intime.jpg" 
+},
+            { 
+  id: 5, 
+  category: "Tisane", 
+  name: "REIN-DIMI FURA", 
+  desc: "Nettoie les Reins en profondeur pour une meilleure Filtration du Sang.", 
+  fullDesc: "<b>Élimination des Calculs :</b> Aide à dissoudre et à évacuer les impuretés et les calculs rénaux. <b>Confort Urinaire :</b> Soulage les douleurs et prévient les infections du système urinaire. <b>Mode d'Emploi (Posologie) :</b> 1.Prendre <b>01 cuillère à soupe</b> du mélange de plantes. 2.Faire bouillir dans 1/2 litre d'eau pendant quelques minutes. 3.Boire la solution en deux temps : <b>Matin et Soir</b>. Il est conseillé de boire beaucoup d'eau tout au long de la journée pendant la cure. 🥗 <b>Guide Alimentaire :</b> Optimisez votre Cure Rénale Pour permettre à vos reins de se reposer et de se purifier efficacement avec REIN-DIMI PURA, voici les habitudes à adopter pendant votre traitement : <b>À Éviter (ou limiter fortement) :</b> .Le Sel en excès : C'est l'ennemi numéro 1 des reins. Évitez de resaler vos plats et fuyez les bouillons de cube industriels trop chargés en sodium. La Viande Rouge : Trop de protéines animales fatiguent les reins. Privilégiez le poisson ou les protéines végétales durant la cure. Les Boissons Sucrées et Gazeuses : Elles favorisent la formation de calculs rénaux. Remplacez-les par de l'eau pure. Les Aliments Transformés : Conserves et plats préparés contiennent des conservateurs qui obligent vos reins à travailler deux fois plus. ✅ <b>À Privilégier :</b> .<b>L'Eau (Essentiel) :</b> Buvez au moins <b>1,5 à 2 litres d'eau par jour</b>. L'eau aide les plantes de la cure à évacuer les toxines. Les Fruits et Légumes frais : La pastèque, le concombre et le persil sont d'excellents alliés naturels pour le drainage. Le Citron : Un peu de jus de citron dans de l'eau tiède le matin aide à prévenir la formation de nouveaux calculs. 💡 <b>Le Conseil en plus de Baladala Fura :</b> Le repos est aussi un médicament. Essayez de dormir suffisamment pendant votre cure pour permettre à votre corps de se régénérer en profondeur ", 
+  price: 7000, 
+  image: "images/REIN-DIMI FURA.jpg" 
+},
+            { 
+  id: 6, 
+  category: "Tisane", 
+  name: "KOLO NI FASSA", 
+  desc: "Combat efficacement les douleurs articulaires et les maux de dos pour une meilleure mobilité.", 
+  fullDesc: "<b>KOLO NI FASSA</b>, une alliance puissante de racines et d'écorces traditionnelles sélectionnées pour soutenir la santé masculine globale. <b>Énergie & Vitalité :</b> Agit contre la fatigue générale et aide à retrouver votre tonus naturel. <b>Soutien Musculaire :</b> Formulé pour renforcer les nerfs (fassa) et soutenir la structure du corps. <b>100% Naturel :</b> Un mélange authentique de plantes brutes, sans aucun additif chimique. 📋 <b>Conseils d'utilisation simples :</b> 1.Remplissez le bidon avec de l'eau (ou du Sprite selon votre préférence). 2.Laissez les racines infuser pendant <b>24 heures</b> pour libérer tous les principes actifs. 3.Buvez <b>2 verres le matin</b> pour bien commencer votre journée. Rechargez le bidon chaque soir pendant <b>1 mois</b> pour une cure complète. <b>La Force par les Racines</b> Le mélange KOLO NI FASSA est conçu pour les hommes actifs qui souhaitent maintenir un corps robuste et performant. Voici comment ses composants agissent sur votre physique : <b>1. Renforcement des Fibres (Fassa)</b> Bienfait : Les racines agissent sur la tonicité des nerfs et des muscles. <b>2. Récupération et Anti-douleur</b> Bienfait : Action ciblée contre les douleurs articulaires et les maux de dos. <b>3. Énergie et Endurance</b> Bienfait : Stimule la circulation sanguine et combat l'asthénie. <b>4. Vitalité Masculine</b> Bienfait : Purifie l'organisme pour optimiser le fonctionnement des organes. 💡 <b>Le Conseil Performance :</b> Pour une efficacité maximale, suivez la cure pendant <b>1 mois complet sans interruption</b>. L'infusion de 24 heures permet d'extraire le cœur des principes actifs des racines pour une force durable.", 
+  price: 7000, 
+  image: "images/KOLO NI FASSA.jpg" 
+},
+            { 
+  id: 7, 
+  category: "Tisane", 
+  name: "FIEVRE TYPHOÏDE (FURA)", 
+  desc: "Combat efficacement les fièvres typhoïdes et les infections présentes dans le sang.", 
+  fullDesc: "<b>Soulagement Complet :</b> Agit contre les maux de tête, la fatigue chronique et les douleurs abdominales. <b>Savoir-faire Traditionnel :</b> Élaboré par la Pharmacopée BALADALA FURA, gage d'authenticité et de qualité à Sikasso. <b>Mode d'Emploi (Posologie) :</b> 1.Prendre <b>une cuillère à soupe</b> du produit. 2.Faire bouillir dans 1/2 litre d'eau. 3.Boire la préparation en deux temps : <b>une partie le matin et l'autre le soir</b>. Pour accompagner le traitement FIEVRE TYPHOÏDE (FURA) et garantir une guérison totale sans rechute, il est essentiel d'adopter des habitudes d'hygiène strictes. <b>Hygiène : Évitez les rechutes de Typhoïde</b> La fièvre typhoïde est une maladie liée à l'eau et aux aliments contaminés. Pour que le traitement de la Pharmacopée Folona soit pleinement efficace, suivez ces règles d'or : <b>Bouillir l'eau :</b> Ne buvez que de l'eau bouillie ou de l'eau minérale capsulée durant toute la durée du traitement. <b>Lavage des mains :</b> Lavez-vous systématiquement les mains au savon après chaque passage aux toilettes et avant de manipuler de la nourriture. <b>Performance :</b> Réduit le temps de récupération après l'effort en apaisant les courbatures 🥗 <b>L'alimentation de sécurité</b> <b>Cuisson complète :</b> Consommez uniquement des aliments bien cuits et servis encore chauds. <b>Lavage des fruits :</b> Épluchez vous-même vos fruits après les avoir soigneusement lavés avec de l'eau saine. Évitez les salades de fruits ou de légumes crus à l'extérieur. <b>Éviter les vendeurs ambulants :</b> Durant votre convalescence, évitez de manger dans la rue pour limiter les risques de nouvelle contamination. 🏠 <b>L'environnement et le repos</b> <b>Reposez-vous :</b> La typhoïde affaiblit énormément le corps. Accordez-vous un repos total pour permettre aux plantes d'agir efficacement sur votre système immunitaire. <b>Hygiène des ustensiles :</b> Veillez à ce que vos assiettes et couverts soient lavés avec de l'eau propre et gardés à l'abri des mouches. 💡 <b>Le Conseil Baladala Fura :</b> Même si vous commencez à vous sentir mieux après quelques jours, <b>terminez impérativement votre sachet de traitement</b> pour éliminer totalement l'infection de votre sang.", 
+  price: 6000, 
+  image: "images/FIEVRE TYPHOÏDE (FURA).jpg" 
+},
+            { 
+  id: 8, 
+  category: "Tisane", 
+  name: "DIABÈTE", 
+  desc: "Conçu pour accompagner les personnes souffrant de diabète de type 1 et de type 2.", 
+  fullDesc: "Formulé à base de plantes sélectionnées pour leur capacité à aider le corps à mieux gérer le glucose. Aide à réduire les sensations de fatigue souvent liées aux pics de glycémie. 📋 <b>Mode d'Emploi (Posologie - Cure de 15 jours) :</b> 1.Verser le contenu du sachet dans un <b>bidon de 1,5 litre</b>. 2.Remplir le bidon avec de l'eau et laisser infuser pendant <b>24 heures</b>. 3.Boire la préparation <b>03 fois par jour (Matin, Midi et Soir)</b>. 4.<b>Note importante :</b> Remplissez le bidon chaque soir avec de l'eau pour maintenir la cure pendant les <b>15 jours prévus</b>. 🥗 <b>Les aliments à privilégier (Vos alliés)</b> <b>Légumes verts :</b> Consommez sans modération des épinards, du gombo, des feuilles de baobab ou des haricots verts. <b>Céréales complètes :</b> Remplacez le riz blanc par du mil, du sorgho ou du fonio intégral. <b>Protéines légères :</b> Privilégiez le poisson, le poulet sans la peau et les œufs. <b>Bonnes graisses :</b> Utilisez l'huile d'olive ou d'arachide en petite quantité. 🚫 <b>Les aliments à éviter (Les ennemis de votre glycémie)</b> <b>Sucres rapides :</b> Supprimez les boissons sucrées, les sodas, les bonbons et les pâtisseries industrielles. <b>Produits raffinés :</b> Évitez le pain blanc, les pâtes blanches et le riz trop cuit. <b>Aliments transformés :</b> Limitez les cubes de bouillon trop salés et les fritures. <b>Fruits trop mûrs :</b> Attention aux mangues très sucrées ou aux bananes trop mûres. 💡 <b>Les 3 règles d'or de BALADALA FURA</b> 1.<b>Régularité :</b> Prenez vos repas à des heures fixes. 2.<b>Hydratation :</b> Buvez de l'eau pure tout au long de la journée. 3.<b>Activité :</b> Une <b>marche de 15 à 20 minutes</b> après le repas du soir aide énormément.", 
+  price: 7000, 
+  image: "images/DIABÈTE.jpg" 
+},
+            { 
+  id: 9, 
+  category: "Tisane", 
+  name: "TENSION FURA", 
+  desc: "Contribue à réduire la fatigue et le stress souvent liés aux problèmes de tension.", 
+  fullDesc: "Aide à stabiliser la tension artérielle grâce aux vertus des plantes traditionnelles. Un produit authentique issu du savoir-faire de la Pharmacopée BALADALA FURA. 📋 <b>Mode d'Emploi (Posologie) :</b> 1.Prendre <b>une cuillère à soupe</b> de produit. 2.Faire bouillir dans 1/2 litre d'eau. 3.Boire la préparation en deux temps : <b>une partie le matin et l'autre le soir</b>. 🚫 <b>Les aliments à éviter (Les ennemis du cœur)</b> <b>L’excès de sel :</b> Réduisez fortement le sel de cuisine et évitez de resaler vos plats à table, car le sel retient l'eau et augmente la tension. <b>Les cubes de bouillon :</b> Très riches en sodium, ils sont souvent les premiers responsables de l'hypertension. <b>Les graisses saturées :</b> Limitez le beurre, la viande rouge grasse et les fritures qui bouchent les artères. <b>Les aliments transformés :</b> Évitez les conserves, les charcuteries et les snacks industriels qui contiennent des conservateurs salés. <b>L'alcool et le tabac :</b> Ces substances durcissent les vaisseaux sanguins et empêchent le traitement de fonctionner de manière optimale. <b>La réglisse :</b> Bien que naturelle, elle est connue pour faire monter la tension artérielle. ✅ <b>Les bonnes habitudes à adopter</b> <b>Favorisez le Potassium :</b> Mangez des bananes, des avocats et des patates douces pour aider à éliminer l'excès de sel. <b>Cuisinez avec des épices :</b> Utilisez l'ail, l'oignon, le gingembre ou le citron pour donner du goût à vos plats sans ajouter de sel. <b>Hydratation :</b> Buvez suffisamment d'eau pure pour faciliter le travail de filtration de vos reins. <b>Note importante :</b> Suivre ces conseils alimentaires tout en prenant votre dose de <b>TENSION FURA</b> (une cuillère à soupe bouillie dans 1/2 litre d'eau, matin et soir) vous aidera à obtenir des résultats beaucoup plus rapides.", 
+  price: 6000, 
+  image: "images/TENSION FURA.jpg" 
+},
+            { 
+  id: 10, 
+  category: "Sirop", 
+  name: "SIROP NOURA", 
+  desc: "Il est particulièrement recommandé pour lutter contre le paludisme chronique, les hémorroïdes et les états de manque d'énergie générale.", 
+  fullDesc: "<b>Soutien du Sang :</b> Aide à purifier l'organisme et à renforcer votre tonus naturel. <b>Qualité Traditionnelle :</b> Issu du savoir-faire authentique, ce sirop est préparé avec soin pour garantir sa pureté. 📋 <b>Conseils d'Utilisation (Posologie)</b> .<b>Pour les Adultes :</b> Prendre une cuillère à soupe 3 fois par jour. .<b>Pour les Enfants :</b> Prendre deux petites cuillères à café matin et soir. 🌡️ <b>Conseils de Conservation :</b> Gardez votre produit intact .<b>À l'abri de la lumière :</b> Ne laissez jamais votre flacon exposé directement aux rayons du soleil, car la chaleur et la lumière peuvent altérer la qualité des principes actifs naturels. .<b>Au frais et au sec :</b> Conservez le sirop dans un endroit frais. Si vous n'avez pas de réfrigérateur, choisissez l'endroit le plus frais de votre maison (par exemple, dans un placard sombre ou au ras du sol sur une surface fraîche). .<b>Bien refermer :</b> Assurez-vous que le bouchon est toujours hermétiquement fermé après chaque utilisation pour éviter toute contamination par l'air. 💡 <b>Le conseil Baladala Fura</b> Si vous remarquez un changement de couleur très prononcé ou une odeur inhabituelle suite à une exposition prolongée à la chaleur, n'hésitez pas à nous contacter pour conseil avant de poursuivre la prise. ", 
+  price: 3000, 
+  image: "images/SIROP NOURA.jpg" 
+},
+            { 
+  id: 11, 
+  category: "Huile", 
+  name: "MAUX DES YEUX", 
+  desc: "Aide à calmer les rougeurs et les sensations d'inconfort.", 
+  fullDesc: "<b>Solution Naturelle :</b> Une formule douce issue de plantes sélectionnées pour apaiser les yeux fatigués. <b>Format Pratique :</b> Un flacon compte-gouttes précis pour une utilisation facile partout avec vous. Format Pratique : Un flacon compte-gouttes précis pour une utilisation facile partout avec vous. 📋 <b>Mode d'Emploi (Posologie) :</b> 1. <b>Appliquer une goutte</b> du produit dans chaque œil. 2. Renouveler l'application <b>3 fois par jour</b>. 3. <b>Conseil :</b> Lavez-vous bien les mains avant chaque utilisation. 🖥️ <b>Gérer le temps devant les écrans (Règle du 20-20-20)</b> L'exposition prolongée aux téléphones et ordinateurs fatigue énormément les yeux. . <b>Faites des pauses régulières :</b> Toutes les 20 minutes, fixez un objet à environ 6 mètres de distance pendant 20 secondes. . <b>Clignez des yeux volontairement :</b> On cligne moins souvent devant un écran. ☀️ <b>Protection et Environnement</b> . <b>Évitez la lumière directe :</b> Ne lisez pas et n'utilisez pas votre téléphone dans l'obscurité totale. . <b>Protégez-vous de la poussière :</b> Portez des lunettes de protection si vous circulez à moto. 🧼 <b>Hygiène lors du traitement</b> . <b>Mains propres :</b> Lavez-vous toujours les mains. . <b>Ne pas toucher l'embout :</b> Évitez que le compte-gouttes ne touche vos cils. . <b>Rappel de la posologie :</b> Appliquez une goutte du produit 3 fois par jour pour un soulagement optimal.", 
+  price: 2000, 
+  image: "images/MAUX DES YEUX.jpg" 
+},
+            { 
+  id: 12, 
+  category: "Poudre", 
+  name: "SABABOU", 
+  desc: "Il soigne efficacement les maux de ventre et les ballonnements.", 
+  fullDesc: "<b>Action Apaisante :</b> Utile pour soulager les douleurs dans d'autres parties du corps. <b>Soin de la Peau :</b> Particulièrement efficace pour traiter les plaies, quelle que soit leur nature. Soin de la Peau : Particulièrement efficace pour traiter les plaies, quelle que soit leur nature. 📋 <b>Mode d'Emploi (Posologie) :</b> 1. <b>Usage Interne :</b> Consommer avec de l'eau tiède pour boire. 2. <b>Usage Externe :</b> Peut être utilisé en poudre sèche (sur les plaies). 3. <b>Fréquence :</b> À utiliser <b>2 fois par jour, matin et soir</b>. 🧼 <b>Fiche Conseil : Nettoyage d'une plaie avant</b> 1. <b>Lavez-vous les mains :</b> Avant de toucher la plaie, lavez vos mains soigneusement avec du savon. 2. <b>Nettoyez la zone :</b> Utilisez de l'eau propre et un savon doux. 3. <b>Désinfectez :</b> Si vous avez un antiseptique doux, appliquez-le délicatement. 4. <b>Séchez sans frotter :</b> Tamponnez doucement le contour de la plaie. 5. <b>Appliquez SABABOU :</b> Une fois la plaie propre, saupoudrez la poudre sèche SABABOU directement sur la zone concernée. 💡 <b>Le conseil Baladala Fura :</b> Pour les plaies, la régularité est essentielle. Appliquez la poudre <b>2 fois par jour (matin et soir)</b> après chaque nettoyage pour maintenir une protection continue.", 
+  price: 3000, 
+  image: "images/SABABOU.jpg" 
+},
+            { 
+  id: 13, 
+  category: "Tisane", 
+  name: "BAIN SOLUTION", 
+  desc: "Aide à prévenir les infections et assure une hygiène rigoureuse de la zone intime.", 
+  fullDesc: "<b>Confort Féminin :</b> Particulièrement efficace contre les inconforts et les irritations vaginales. <b>Soin Multi-Âge :</b> Convient à toutes les femmes, quel que soit leur âge, pour une protection et une fraîcheur durable. 📋 <b>Mode d'Emploi (Utilisation) :</b> 1. Faire bouillir une quantité appropriée de la solution dans de l'eau. 2. Utiliser pour la <b>toilette intime externe</b>. 3. Pratiquer ce soin régulièrement pour maintenir une protection optimale. 🌸 <b>Guide : Prévenir les infections au quotidien</b> <b>1. Une hygiène douce et adaptée.</b> . <b>Lavage externe uniquement :</b> Limitez la toilette à la vulve (partie externe). Le vagin est un organe auto-nettoyant ; les douches vaginales internes perturbent la flore protectrice. . <b>Séchage méticuleux :</b> Après la toilette, séchez-vous délicatement en tamponnant avec une serviette propre et sèche. <b>2. Le choix des vêtements</b> . <b>Privilégiez le coton :</b> Portez des sous-vêtements en fibres naturelles (100% coton). . <b>Évitez les vêtements trop serrés :</b> Les pantalons très moulants créent de la chaleur et des frottements. <b>3. Gestes aux toilettes</b> . <b>Le bon mouvement :</b> Essuyez-vous toujours de l'avant vers l'arrière. <b>4. Pendant les cycles et rapports</b> . <b>Changez de protection régulièrement :</b> Ne gardez pas une protection hygiénique trop longtemps. . <b>Hygiène post-rapport :</b> Il est conseillé d'uriner après chaque rapport sexuel. 💡 <b>Le rappel :</b> N'oubliez pas d'utiliser votre <b>BAIN SOLUTION</b> régulièrement en suivant la posologie : faites bouillir la solution et utilisez-la pour votre toilette externe pour une protection optimale.", 
+  price: 6000, 
+  image: "images/BAIN SOLUTION.jpg" 
+},
+            { 
+  id: 14, 
+  category: "Tisane", 
+  name: "INFECTIONS URINAIRES", 
+  desc: "Aide à éliminer les bactéries responsables des infections urinaires.", 
+  fullDesc: "<b>Confort Rapide :</b> Réduit les sensations de brûlure et les envies pressantes. <b>Origine Naturelle :</b> Un mélange de plantes authentiques sans additifs chimiques. 📋 <b>Conseils de Préparation (Posologie) :</b> 1. Prendre <b>une cuillère à soupe</b> du mélange de plantes. 2. Faire bouillir dans de l'eau pendant <b>10 à 15 minutes</b>. 3. Laisser infuser et boire la préparation régulièrement tout au long de la journée. 💧 <b>L'Hydratation : Votre Meilleure Alliée</b> <b>Buvez beaucoup d'eau :</b> Essayez de boire au moins <b>1,5 à 2 litres d'eau par jour</b>. Cela permet de rincer la vessie et d'éliminer les bactéries plus rapidement. <b>N'attendez pas d'avoir soif :</b> Buvez par petites gorgées tout au long de la journée. 🍏 <b>Ce qu'il faut privilégier</b> Les aliments riches en vitamine C (citron, orange) et les fibres (légumes verts). 🚫 <b>Ce qu'il faut éviter (Les irritants)</b> <b>Le sucre raffiné :</b> Les bactéries se nourrissent de sucre. <b>Les épices fortes :</b> Le piment peut irriter davantage la paroi de la vessie. <b>Le café et l'alcool :</b> Ces boissons sont déshydratantes. <b>Le conseil en plus :</b> Allez aux toilettes dès que vous en ressentez le besoin. Retenir son urine permet aux bactéries de se développer plus facilement.", 
+  price: 5000, 
+  image: "images/INFECTIONS URINAIRES.jpg" 
+},
+            { 
+  id: 15, 
+  category: "Tisane", 
+  name: "FASSA-BANA LIPTION", 
+  desc: "Efficace contre les douleurs articulaires, l'arthrose et le rhumatisme.", 
+  fullDesc: "<b>Récupération Physique :</b> Aide à apaiser les maux de dos, la fatigue générale et les courbatures. <b>100% Naturel :</b> Une sélection de plantes de haute qualité pour un soin respectueux de votre corps. 📋 <b>Mode d'Emploi (Posologie) :</b> 1. Prendre <b>01 cuillère à soupe</b> du produit. 2. Faire bouillir avec deux bols d'eau pendant <b>10 à 15 minutes</b>. 3. Boire en <b>2 temps, le matin et le soir</b>. 🧘 <b>Fiche Bien-Être : Étirements Doux pour vos Articulations</b> 1. <b>Réveil des Cervicales (Cou)</b> .Le geste : Assis ou debout, baissez doucement le menton vers la poitrine. .Bienfait : Libère les tensions dans la nuque. 2. <b>Libération des Épaules</b> .Le geste : Faites des cercles lents avec vos épaules. .Bienfait : Assouplit les articulations des bras. 3. <b>Étirement du Dos de Chat</b> .Le geste : Arrondissez le dos en expirant, puis creusez-le doucement. .Bienfait : Idéal pour soulager les maux de dos. 4. <b>Assouplissement des Hanches et Jambes</b> .Le geste : Assis, levez un genou vers votre poitrine pendant 10 secondes. .Bienfait : Aide à lutter contre l'arthrose. 💡 <b>Conseils de votre Expert Baladala Fura</b> .<b>Douceur avant tout :</b> Ne forcez jamais. .<b>Respiration :</b> Inspirez et expirez profondément. .<b>Le bon moment :</b> Pratiquez ces exercices juste après avoir bu votre tasse de <b>FASSA-BANA LIPTION</b> tiède. 🌟 <b>Un petit pas chaque jour pour un corps sans douleur !</b> 🌟 .Moins de raideur : Bouger chaque matin. .Plus d'énergie : Le mouvement chasse la fatigue. .Meilleure efficacité : Vos étirements préparent votre corps à mieux absorber les bienfaits de vos plantes.", 
+  price: 5000, 
+  image: "images/FASSA-BANA LIPTION.jpg" 
+},
+            { 
+  id: 16, 
+  category: "Poudre", 
+  name: "EJACULATION TARDIVE", 
+  desc: "Aide à réguler les fonctions naturelles pour une meilleure performance. ", 
+  fullDesc: "<b>Boost d'Énergie :</b> Combat la fatigue et le manque d'entrain au quotidien. <b>Composition Naturelle :</b> Une poudre issue de plantes sélectionnées pour leurs vertus fortifiantes, sans agents chimiques. <b>Confidentialité & Efficacité :</b> Un allié discret pour une vie de couple plus épanouie. 📋 <b>Conseils d'Utilisation :</b> 1. Suivre la posologie indiquée sur le flacon (<b>généralement une dose par jour</b>). 2. À consommer selon les recommandations de votre spécialiste pour un résultat durable. 3. Maintenir une hygiène de vie saine (alimentation équilibrée et repos) en complément. 🍌 <b>Les Fruits de l'Énergie</b> .<b>La Banane :</b> Riche en potassium et en vitamines B. .<b>La Pastèque :</b> Favorise une meilleure circulation sanguine, essentielle pour la vigueur masculine. .<b>La Grenade :</b> Aide à réduire la fatigue et à améliorer la vitalité globale. .🥔 <b>Les Racines et Épices Puissantes</b> .<b>Le Gingembre :</b> Reconnu pour ses propriétés stimulantes. .<b>Le Petit Piment (avec modération) :</b> Stimule le métabolisme et la circulation. .<b>L'Ail :</b> Purificateur du sang pour un système cardiovasculaire sain. .🍯 <b>Le Conseil Spécial Pharmacopée</b> <b>Le Miel Pur :</b> Remplacez le sucre raffiné par une <b>cuillère de miel naturel le matin</b>. C'est une source de bore qui aide à réguler les hormones naturelles.", 
+  price: 6000, 
+  image: "images/EJACULATION TARDIVE.jpg" 
+},
+            { 
+  id: 17, 
+  category: "Poudre", 
+  name: "FOUROU DIMI FOURA", 
+  desc: "Aide à apaiser les douleurs liées aux ulcères gastriques.", 
+  fullDesc: "<b>Digestion Facilitée :</b> Favorise un transit fluide et une digestion légère après les repas. <b>Confort de l'Estomac :</b> Réduit les sensations de brûlures et les ballonnements. Confort de l'Estomac : Réduit les sensations de brûlures et les ballonnements. 📋 <b>Mode d'Emploi (Posologie) :</b> 1. Prendre <b>01 cuillère à café</b> du produit. 2. Renouveler la prise <b>3 fois par jour : le matin, à midi et le soir</b>. 3. <b>Conseil important :</b> Laissez agir environ <b>2 minutes</b> après la prise avant de consommer autre chose. 🥦 <b>Les Légumes Doux et Cuits</b> .<b>La Carotte :</b> Cuite à la vapeur ou en purée, elle aide à réguler l'acidité. .La Carotte : Cuite à la vapeur ou en purée, elle aide à réguler l'acidité. .<b>La Courge et le Potiron :</b> Leurs textures fondantes sont très bien tolérées. .<b>La Pomme de terre :</b> Elle possède des propriétés cicatrisantes. 🍌 <b>Les Fruits Apaisants</b> .<b>La Banane mûre :</b> Elle agit comme un pansement naturel. .<b>La Pomme cuite (en compote) :</b> Très douce, elle facilite le transit. .<b>La Papaye :</b> Contient de la papaïne qui facilite la digestion. 🥣 <b>Les Féculents Légers</b> .<b>Le Riz blanc :</b> Facile à assimiler. .<b>L'Avoine :</b> Protège les parois de l'estomac. 🥤 <b>L'Hydratation Intelligente</b> .<b>L'Eau tiède :</b> Facilite le travail de l'estomac. .<b>Le Miel :</b> Aide à cicatriser les parois. <b>Petit rappel :</b> Évitez de manger trop chaud ou trop froid.", 
+  price: 2500, 
+  image: "images/FOUROU DIMI FOURA.jpg" 
+},
+            { 
+  id: 18, 
+  category: "Poudre", 
+  name: "KONONA BANA", 
+  desc: "Spécialement formulé pour traiter les maladies ventrales et les inconforts abdominaux.", 
+  fullDesc: "<b>Pureté Naturelle :</b> Une poudre élaborée à partir d'ingrédients naturels sélectionnés pour leurs propriétés apaisantes. 📋 <b>Mode d'Emploi (Posologie) :</b> 1. Prendre <b>une cuillerée à café</b> du produit. 2. Mélanger avec de l'eau. 3. Consommer <b>2 fois par jour, le matin et le soir</b>. 🚫 <b>Boissons à éviter pour un ventre apaisé</b> .<b>Les Boissons Gazeuses et Sodas :</b> Les bulles favorisent les ballonnements et l'aérophagie. .<b>Le Café et le Thé Fort :</b> La caféine et la théine stimulent l'acidité gastrique. .<b>Les Boissons Très Sucrées :</b> Un excès de sucre peut provoquer des fermentations dans l'intestin. .<b>L'Alcool :</b> C'est un irritant majeur pour les parois de l'estomac et de l'intestin. .<b>Les Jus de Fruits Acides :</b> Peuvent accentuer les sensations de brûlure. .<b>Les Boissons Glacées :</b> Le froid intense peut provoquer des spasmes. Privilégiez toujours des boissons à température ambiante ou tièdes. ✅ <b>Ce qu'il faut privilégier :</b> <b>L'eau plate :</b> À boire tout au long de la journée pour aider l'organisme à éliminer les toxines. .<b>Les tisanes douces :</b> Comme le gingembre léger ou la menthe, qui complètent bien l'action de votre traitement ", 
+  price: 2500, 
+  image: "images/KONONA BANA.jpg" 
+},
+            { 
+  id: 19, 
+  category: "Sirop", 
+  name: "SIROP YASMINE", 
+  desc: "Idéal pour apaiser la gorge et libérer les bronches encombrées.", 
+  fullDesc: "<b>Action Naturelle :</b> Une formulation liquide qui facilite une absorption rapide par l'organisme pour un effet immédiat. 📋 <b>Mode d'Emploi (Posologie) :</b>   <b>Adultes :</b> Une cuillerée à soupe, trois fois par jour. <b>Enfants :</b> Une cuillerée à café, deux fois par jour. 📅 <b>Planning de Prise Quotidien :</b>  1. Dose Adulte (15 ml) 1 cuillère à soupe Après le petit-déjeuner, déjeuner et le dîner Horaires <b>( 8h, 13h, 20h )</b>. 2. Dose Enfant (5 ml) 1 cuillère à café Après le petit-déjeuner et le dîner Horaires <b>( 8h et 20h )</b>. Durée : Le traitement est généralement de courte durée pour une efficacité ciblée. 🏠 <b>Optimisez votre environnement</b> .<b>Humidifiez l'air :</b> Un air trop sec irrite la gorge. Placez un bol d'eau près d'une source de chaleur ou utilisez un humidificateur pour garder les muqueuses hydratées. .<b>Aérez votre intérieur :</b> Ouvrez les fenêtres au moins 10 minutes par jour pour renouveler l'air et évacuer les microbes. .<b>Évitez les irritants :</b> Restez loin de la fumée de tabac, des parfums d'ambiance ou des produits chimiques qui peuvent aggraver la toux. 🍵 <b>Hydratation et alimentation</b> .<b>Buvez chaud :</b> Les tisanes à base de gingembre ou de citron, agrémentées d'une touche de miel, aident à fluidifier les sécrétions. .<b>L'eau est essentielle :</b> Buvez suffisamment d'eau tout au long de la journée pour aider votre corps à éliminer les toxines. .<b>Repas légers :</b> Privilégiez des bouillons de légumes ou de poulet, riches en nutriments et faciles à digérer. 💤 <b>Repos et posture</b> .<b>Surélevez votre tête :</b> Pour dormir, utilisez un oreiller supplémentaire. Cela permet de dégager les voies respiratoires et d'éviter que le mucus ne s'accumule dans la gorge. .<b>Repos total :</b> Votre corps a besoin d'énergie pour combattre l'infection. Accordez-vous de vrais moments de sommeil. <b>Petit rappel :</b> Ce sirop est conçu pour les adultes (une cuillère à soupe, 3 fois par jour) et les enfants (une cuillère à café, 2 fois par jour). Veillez à respecter ces doses pour un confort optimal. ", 
+  price: 3000, 
+  image: "images/SIROP YASMINE.jpg" 
+},
+
+                {
+id: 20, 
+  category: "Tisane", 
+  name: "INSUFFISANCE RÉNALE", 
+  desc: "Contribue au maintien d'un environnement rénal sain et équilibré.", 
+  fullDesc: "<b>Aide à la Filtration :</b> Formulé pour soutenir la capacité naturelle du corps à filtrer le sang et à éliminer les impuretés. <b>Savoir-faire Traditionnel :</b> Une recette authentique élaborée avec soin pour offrir un soutien doux et respectueux de votre corps. 📋 <b>Mode d'Emploi (Posologie) :</b>   <b>1.</b> Utilisez une cuillère à soupe du produit. <b>2.</b> Faites bouillir dans un litre d'eau pendant environ 10 à 15 minutes. <b>3.</b> Consommez la solution en deux temps, matin et soir, pour une efficacité optimale tout au long de la journée. 📅 <b>🚫 Les aliments à limiter ou à éviter</b>  <b>L'excès de sel :</b> Il favorise la rétention d'eau et augmente la tension artérielle, ce qui fatigue directement les petits vaisseaux des reins. <b>La viande rouge en grande quantité :</b> Une consommation excessive de protéines animales produit beaucoup de déchets azotés que les reins doivent éliminer. <b>Les produits transformés et bouillons cubes :</b> Ils sont souvent très riches en sodium et en conservateurs artificiels. <b>Les boissons sucrées et sodas :</b> Le sucre en excès et certains additifs (comme l'acide phosphorique) peuvent favoriser la formation de calculs ou irriter le système rénal. <b>Les aliments très riches en potassium (si le stade est avancé) :</b> Dans certains cas, il faut modérer la consommation de bananes, d'avocats ou de chocolat, mais demandez conseil à votre spécialiste. ⚠️ Les habitudes à corriger <b>L'automédication :</b> Évitez de prendre des anti-inflammatoires (comme l'ibuprofène) sans avis médical, car ils peuvent être toxiques pour les reins. <b>La déshydratation :</b> Ne pas boire assez d'eau empêche les reins de bien filtrer les toxines. <b>La consommation de tabac et d'alcool :</b> Ils altèrent la circulation sanguine et augmentent la toxicité globale dans le corps. <b>Retenir son envie d'uriner :</b> Cela favorise la stagnation des bactéries et peut causer des infections urinaires qui remontent vers les reins. <b>✅ Le bon réflexe</b> Privilégiez une alimentation équilibrée, riche en légumes verts cuits, et buvez votre litre d'eau de préparation INSUFFISANCE RÉNALE comme indiqué dans votre posologie pour aider au nettoyage naturel du corps. ", 
+  price: 20000, 
+  image: "images/INSUFFISANCE RÉNALE.jpg"
+},
+
+                {
+id: 21, 
+  category: "Tisane", 
+  name: "PRO-SPERME (WASSIA)", 
+  desc: "Formulé pour aider à traiter les déséquilibres liés à la spermatogenèse.", 
+  fullDesc: "<b>Amélioration de la Qualité :</b> Travaille à optimiser la concentration et la mobilité pour une meilleure vitalité. <b>Solution Naturelle :</b> Une approche respectueuse basée sur les richesses de la pharmacopée traditionnelle pour un équilibre durable. 📋 <b>Mode d'Emploi (Posologie) :</b>   <b>1.</b> Prendre une cuillerée du produit. <b>2.</b> Mélanger avec du lait chaud ou un yaourt pour une meilleure assimilation. <b>3.</b> À consommer chaque soir après le dîner avant de vous coucher. <b>4.</b> <b>Note importante :</b> Pour un traitement complet et efficace, l'utilisation de trois pots est généralement recommandée. <b>🥗 Une Alimentation Riche en Nutriments</b>  <b>Privilégiez les antioxydants :</b> Consommez des fruits et légumes colorés (tomates, carottes, épinards) qui aident à protéger les cellules contre le stress oxydatif. <b>Faites le plein de Zinc et de Sélénium :</b> Intégrez des noix (noix de cajou, amandes), des graines de courge et des céréales complètes, qui sont des minéraux indispensables à la fertilité masculine. <b>Outils de soutien :</b> Le mélange avec du lait chaud ou du yaourt, comme recommandé pour votre traitement, facilite l'absorption des principes actifs.  <b>💤 Le Sommeil et la Récupération</b> <b>Respectez le rythme hormonal :</b> Essayez de dormir entre 7 et 8 heures par nuit. Un manque de sommeil peut abaisser le taux de testostérone. <b>La prise du soir :</b> Consommer votre produit chaque soir après le dîner permet aux actifs de travailler pendant que votre corps est au repos total.  <b>🏃 Habitues de Vie et Environnement</b> <b>Évitez la chaleur excessive :</b> Pour une production optimale, il est conseillé d'éviter les vêtements trop serrés ou les bains trop chauds prolongés. </b> <b>Réduisez les toxines :</b> Limitez autant que possible la consommation de tabac et d'alcool, car ils peuvent altérer la mobilité et la concentration de manière significative. <b>Gestion du stress :</b> Pratiquez une activité physique régulière ou des techniques de respiration pour maintenir un équilibre hormonal stable. <b>💡 Rappel important pour votre cure</b> pour une efficacité optimale et un résultat durable, il est fortement recommandé d'utiliser trois pots de la préparation de manière continue. ", 
+  price: 18000, 
+  image: "images/PRO-SPERME (WASSIA).jpg"
+},
+
+             {
+id: 22, 
+  category: "Poudre", 
+  name: "DEMISSENN KOURANI 12 ans", 
+  desc: "Conçu pour aider à lutter contre la fatigue sexuelle et les baisses de libido.", 
+  fullDesc: "<b>Performance Durable :</b> Agit pour améliorer la qualité de l'érection et favoriser une meilleure endurance. <b>Équilibre Naturel :</b> Aide à réguler les fonctions masculines pour une harmonie retrouvée au quotidien. 📋 <b>Mode d'Emploi (Posologie) :</b>   <b>1.</b> Utilisez une cuillère à café de la poudre. <b>2.</b> Prenez le produit au crépuscule (fin de journée). <b>3.</b> Accompagnez la prise avec de l'eau tiède pour une meilleure absorption. <b>🐝 Les Boosters Naturels</b> <b>Le Miel Pur :</b> C'est une source d'énergie immédiate qui facilite également l'absorption des principes actifs de la poudre. <b>Le Gingembre :</b> Reconnu pour ses vertus stimulantes sur la circulation sanguine, il aide à réveiller la vitalité du corps. <b>Le Petit Piment ou le Poivre noir :</b> En petites quantités, ils agissent comme des agents chauffants naturels qui soutiennent l'énergie masculine. <b>🥗 L'Alimentation de Soutien</b> <b>Les Fruits à coque :</b> Consommez des arachides grillées, des noix de cajou ou des amandes, riches en bons gras nécessaires à l'équilibre hormonal. <b>Les Oignons et l'Ail :</b> Ces condiments sont d'excellents alliés pour la santé vasculaire, essentielle à une bonne performance. <b>Les Protéines légères :</b> Privilégiez les œufs ou le poisson, qui fournissent les acides aminés nécessaires à l'endurance physique. <b>💧 Conseils de Prise et d'Hygiène</b> <b>L'Eau Tiède :</b> Comme indiqué dans votre posologie, l'utilisation d'eau tiède au crépuscule permet de libérer plus rapidement les propriétés de la plante dans l'organisme. <b>Évitez le Stress :</b> La fatigue mentale est l'ennemi de la libido ; accordez-vous un moment de calme avant la prise de votre traitement. <b>Réduisez le Sucre Industriel :</b> Les boissons trop sucrées peuvent fatiguer l'organisme et diminuer l'énergie sur le long terme. ", 
+  price: 15000, 
+  image: "images/DEMISSENN KOURANI 12 ans.jpg"
+},
+
+
+    ];
+
+        // Initialisation
+        document.addEventListener('DOMContentLoaded', function() {
+            // Charger le panier depuis localStorage
+            loadCart();
+            
+            // Afficher les produits
+            filterProducts();
+            
+            // Vérifier le thème sauvegardé
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark-mode');
+                const icon = document.querySelector('.theme-toggle');
+                if (icon) icon.classList.replace('fa-moon', 'fa-sun');
+            }
+            
+            // Gestionnaire pour fermer les modals en cliquant dehors
+            window.onclick = function(event) {
+                if (event.target.classList.contains('modal')) {
+                    event.target.style.display = 'none';
+                }
+            };
+        });
+
+        // Fonctions du panier
+        function loadCart() {
+            const savedCart = localStorage.getItem('cartDrKone');
+            if (savedCart) {
+                try {
+                    cart = JSON.parse(savedCart);
+                } catch (e) {
+                    cart = [];
+                }
+            } else {
+                cart = [];
+            }
+            updateCart();
+        }
+
+        function saveCart() {
+            localStorage.setItem('cartDrKone', JSON.stringify(cart));
+        }
+
+        function addToCart(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+            
+            const existingItem = cart.find(item => item.id === id);
+            
+            if (existingItem) {
+                existingItem.quantity = (existingItem.quantity || 1) + 1;
+            } else {
+                cart.push({
+                    ...product,
+                    quantity: 1
+                });
+            }
+            
+            saveCart();
+            updateCart();
+            animateCartIcon();
+            showNotification(`${product.name} ajouté au panier`);
+        }
+
+        function updateCart() {
+            // Mettre à jour les compteurs
+            const totalItems = cart.reduce((sum, item) => sum + (item.quantity || 1), 0);
+            document.getElementById('cart-count').textContent = totalItems;
+            document.getElementById('cart-count-mobile').textContent = totalItems;
+            
+            // Afficher les articles dans le panier
+            const cartContainer = document.getElementById('cart-items-container');
+            const cartFooter = document.getElementById('cart-footer');
+            const cartEmpty = document.getElementById('cart-empty-msg');
+            
+            if (!cartContainer || !cartFooter || !cartEmpty) return;
+            
+            if (cart.length === 0) {
+                cartContainer.innerHTML = '';
+                cartFooter.style.display = 'none';
+                cartEmpty.style.display = 'block';
+                return;
+            }
+            
+            cartFooter.style.display = 'block';
+            cartEmpty.style.display = 'none';
+            
+            let cartHTML = '';
+            let total = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * (item.quantity || 1);
+                total += itemTotal;
+                
+                cartHTML += `
+                    <div class="cart-item">
+                        <div class="cart-item-info">
+                            <img src="${item.image}" class="cart-item-img" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2260%22%20height%3D%2260%22%20viewBox%3D%220%200%2060%2060%22%3E%3Crect%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23f0f0f0%22%2F%3E%3Ctext%20x%3D%2230%22%20y%3D%2235%22%20font-size%3D%2210%22%20fill%3D%22%23999%22%20text-anchor%3D%22middle%22%3EProduit%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                            <div class="cart-item-details">
+                                <h4>${item.name}</h4>
+                                <p class="cart-item-price">${item.price.toLocaleString()} F CFA</p>
+                            </div>
+                        </div>
+                        <div class="cart-item-actions">
+                            <button class="qty-btn" onclick="changeQuantity(${item.id}, -1)">-</button>
+                            <span class="item-qty">${item.quantity || 1}</span>
+                            <button class="qty-btn" onclick="changeQuantity(${item.id}, 1)">+</button>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            cartContainer.innerHTML = cartHTML;
+            document.getElementById('cart-total-amount').textContent = total.toLocaleString();
+        }
+
+        function changeQuantity(id, delta) {
+            const index = cart.findIndex(item => item.id === id);
+            if (index === -1) return;
+            
+            const newQty = (cart[index].quantity || 1) + delta;
+            
+            if (newQty <= 0) {
+                cart.splice(index, 1);
+            } else {
+                cart[index].quantity = newQty;
+            }
+            
+            saveCart();
+            updateCart();
+        }
+
+        function animateCartIcon() {
+            const cartIcon = document.querySelector('.cart-icon');
+            if (cartIcon) {
+                cartIcon.classList.add('cart-animate');
+                setTimeout(() => {
+                    cartIcon.classList.remove('cart-animate');
+                }, 500);
+            }
+        }
+
+        function showNotification(message) {
+            // Créer une notification toast simple
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                bottom: 20px;
+                left: 50%;
+                transform: translateX(-50%);
+                background: var(--primary-green);
+                color: white;
+                padding: 12px 24px;
+                border-radius: 50px;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+                z-index: 9999;
+                animation: slideUp 0.3s ease;
+            `;
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.animation = 'fadeOut 0.3s ease';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 3000);
+        }
+
+        // Fonctions de filtrage
+        function filterProducts() {
+            const searchInput = document.getElementById('search-input');
+            const sortSelect = document.getElementById('sort-price');
+            const productsGrid = document.getElementById('products-grid');
+            
+            if (!searchInput || !sortSelect || !productsGrid) return;
+            
+            const searchTerm = searchInput.value.toLowerCase();
+            const sortValue = sortSelect.value;
+            
+            let filteredProducts = products.filter(product => {
+                const matchesCategory = currentCategory === 'all' || product.category === currentCategory;
+                const matchesSearch = product.name.toLowerCase().includes(searchTerm) || 
+                                      (product.desc && product.desc.toLowerCase().includes(searchTerm));
+                return matchesCategory && matchesSearch;
+            });
+            
+            // Trier
+            if (sortValue === 'asc') {
+                filteredProducts.sort((a, b) => a.price - b.price);
+            } else if (sortValue === 'desc') {
+                filteredProducts.sort((a, b) => b.price - a.price);
+            }
+            
+            // Générer le HTML
+            if (filteredProducts.length === 0) {
+                productsGrid.innerHTML = `
+                    <div style="grid-column: 1/-1; text-align: center; padding: 40px;">
+                        <i class="fas fa-search fa-3x" style="color: var(--text-light); opacity: 0.3;"></i>
+                        <p style="margin-top: 20px; color: var(--text-light);">Aucun produit trouvé</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            let html = '';
+            filteredProducts.forEach(product => {
+                html += `
+                    <div class="product-card" onclick="showProductDetails(${product.id})">
+                        <img src="${product.image}" class="product-img" alt="${product.name}" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22280%22%20height%3D%22220%22%20viewBox%3D%220%200%20280%20220%22%3E%3Crect%20width%3D%22280%22%20height%3D%22220%22%20fill%3D%22%23f0f0f0%22%2F%3E%3Ctext%20x%3D%22140%22%20y%3D%22110%22%20font-size%3D%2216%22%20fill%3D%22%23999%22%20text-anchor%3D%22middle%22%3E${product.name}%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                        <h3 class="product-name">${product.name}</h3>
+                        <p class="product-desc">${product.desc}</p>
+                        <p class="product-price">${product.price.toLocaleString()} F CFA</p>
+                        <button class="add-to-cart-btn" onclick="event.stopPropagation(); addToCart(${product.id})">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                `;
+            });
+            
+            productsGrid.innerHTML = html;
+        }
+
+        function setCategory(category, button) {
+            currentCategory = category;
+            
+            // Mettre à jour les boutons actifs
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            button.classList.add('active');
+            
+            filterProducts();
+        }
+
+        // Fonctions des modals
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Fonction pour afficher les détails d'un produit
+        function showProductDetails(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            
+            const detailContent = document.getElementById('product-detail-content');
+            if (!detailContent) return;
+            
+            detailContent.innerHTML = `
+                <img src="${product.image}" alt="${product.name}" style="width: 100%; max-height: 300px; object-fit: contain; border-radius: 12px; margin-bottom: 20px; background: #f3f4f6; padding: 10px;" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22300%22%20viewBox%3D%220%200%20600%20300%22%3E%3Crect%20width%3D%22600%22%20height%3D%22300%22%20fill%3D%22%23f0f0f0%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22150%22%20font-size%3D%2220%22%20fill%3D%22%23999%22%20text-anchor%3D%22middle%22%3E${product.name}%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                <h2 style="color: var(--dark-green); margin-bottom: 10px;">${product.name}</h2>
+                <p style="color: var(--primary-green); font-weight: bold; font-size: 1.5rem; margin-bottom: 20px;">${product.price.toLocaleString()} F CFA</p>
+                <div style="margin-bottom: 20px; line-height: 1.8;">${product.fullDesc}</div>
+                <button class="btn btn-primary" onclick="addToCart(${product.id}); closeModal('product-detail-modal');">
+                    <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                </button>
+            `;
+            
+            openModal('product-detail-modal');
+        }
+
+        // Fonctions de paiement
+        function selectPayment(method, element) {
+            // Désactiver toutes les options
+            document.querySelectorAll('.pay-option').forEach(el => {
+                el.classList.remove('active');
+            });
+            
+            // Activer l'option sélectionnée
+            element.classList.add('active');
+            
+            // Masquer toutes les instructions
+            document.querySelectorAll('.payment-instruction').forEach(el => {
+                el.classList.remove('visible');
+            });
+            
+            // Afficher l'instruction correspondante
+            const instructionMap = {
+                'orange': 'instruction-orange',
+                'moov': 'instruction-moov',
+                'wave': 'instruction-wave'
+            };
+            
+            const instructionId = instructionMap[method];
+            if (instructionId) {
+                document.getElementById(instructionId).classList.add('visible');
+            }
+            
+            // Définir la méthode de paiement sélectionnée
+            selectedPaymentMethod = {
+                'orange': 'Orange Money',
+                'moov': 'My Moov Mali (Flooz)',
+                'wave': 'Wave Mali'
+            }[method] || "Non spécifié";
+        }
+
+        // Fonction de checkout WhatsApp
+        function checkoutWhatsApp(event) {
+            event.preventDefault();
+            
+            if (cart.length === 0) {
+                alert('Votre panier est vide');
+                return;
+            }
+            
+            const customerName = document.getElementById('cust-name').value;
+            const customerCity = document.getElementById('cust-city').value;
+            
+            if (!customerName || !customerCity) {
+                alert('Veuillez remplir tous les champs');
+                return;
+            }
+            
+            // Construire le message
+            let message = `Bonjour Dr KONE, je souhaite commander :\n\n`;
+            
+            let total = 0;
+            cart.forEach(item => {
+                const itemTotal = item.price * (item.quantity || 1);
+                total += itemTotal;
+                message += `• ${item.name} (x${item.quantity || 1}) : ${itemTotal.toLocaleString()} F CFA\n`;
+            });
+            
+            message += `\n💰 *TOTAL : ${total.toLocaleString()} F CFA*`;
+            message += `\n\n👤 *Client :* ${customerName}`;
+            message += `\n📍 *Livraison :* ${customerCity}`;
+            message += `\n💳 *Paiement :* ${selectedPaymentMethod}`;
+            message += `\n\nMerci de me confirmer la commande.`;
+            
+            // Encoder le message pour WhatsApp
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
+            
+            // Ouvrir WhatsApp
+            window.open(whatsappUrl, '_blank');
+            
+            // Optionnel : vider le panier après commande
+            // cart = [];
+            // saveCart();
+            // updateCart();
+            // closeModal('cart-modal');
+        }
+
+        // Fonction pour envoyer un message de contact
+        function sendContactMessage(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('contact-name').value;
+            const phone = document.getElementById('contact-phone').value;
+            const message = document.getElementById('contact-message').value;
+            
+            const fullMessage = `Bonjour Dr KONE,\n\nMessage de ${name} (${phone}) :\n\n${message}`;
+            const encodedMessage = encodeURIComponent(fullMessage);
+            const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
+            
+            window.open(whatsappUrl, '_blank');
+            closeModal('contact-modal');
+            
+            // Réinitialiser le formulaire
+            document.getElementById('contact-name').value = '';
+            document.getElementById('contact-phone').value = '';
+            document.getElementById('contact-message').value = '';
+        }
+
+        // Fonction pour le mode sombre
+        function toggleTheme() {
+            document.body.classList.toggle('dark-mode');
+            const icon = document.querySelector('.theme-toggle');
+            
+            if (document.body.classList.contains('dark-mode')) {
+                icon.classList.replace('fa-moon', 'fa-sun');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                icon.classList.replace('fa-sun', 'fa-moon');
+                localStorage.setItem('theme', 'light');
+            }
+        }
+
+        // Fonction pour le bouton retour en haut
+        window.onscroll = function() {
+            const backToTop = document.getElementById('back-to-top');
+            if (backToTop) {
+                if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                    backToTop.style.display = 'block';
+                } else {
+                    backToTop.style.display = 'none';
+                }
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Fonction pour fermer le menu mobile (si nécessaire)
+        function closeMobileMenu() {
+            // Implémentation si besoin
+        }
+
+        // Exposer les fonctions nécessaires globalement
+        window.addToCart = addToCart;
+        window.changeQuantity = changeQuantity;
+        window.filterProducts = filterProducts;
+        window.setCategory = setCategory;
+        window.showProductDetails = showProductDetails;
+        window.openModal = openModal;
+        window.closeModal = closeModal;
+        window.selectPayment = selectPayment;
+        window.checkoutWhatsApp = checkoutWhatsApp;
+        window.sendContactMessage = sendContactMessage;
+        window.toggleTheme = toggleTheme;
+        window.scrollToTop = scrollToTop;
+        window.closeMobileMenu = closeMobileMenu;
+    </script>
+</body>
+</html>
